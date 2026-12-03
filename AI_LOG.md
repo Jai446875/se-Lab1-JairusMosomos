@@ -10,3 +10,5 @@
 
 ## AI disclosure
 I also used Claude (Anthropic) during this lab for setup help (Codespaces, Git configuration, VS Code interpreter and terminal errors) and for wording my README goal and project idea. Claude also helped word this log entry from the facts of what I did.
+
+- Also asked: "Explain what git commit does in one sentence." Copilot answered that git commit records the staged changes as a new snapshot in the repository's history.
